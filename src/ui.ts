@@ -159,7 +159,7 @@ export function complete(index: number, done: number[], start: (i: number) => vo
   const last = index === 4
   const all = done.length === levels.length
   panel(
-    all ? 'Terima kasih!' : 'Cahaya!',
+    all ? 'Thank you!' : 'All lit up!',
     all ? 'All five levels complete' : `Level ${two(index + 1)} complete`,
     `
     <p class="description">All ${levels[index].lamps.length} pelita shine in ${levels[index].name}.</p>
